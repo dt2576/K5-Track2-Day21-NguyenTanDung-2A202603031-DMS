@@ -295,3 +295,18 @@ Official c1 agreement is now available as submission/qc/agreement.json. Source c
 is still incomplete in the current local inputs (c2/c3 original ZIPs no longer available in Downloads);
 prior supplied group reports remain separate. Group normalized AFTER and a final Release decision have not
 been fabricated. No CVAT/server writes or live rehearsal occurred.
+
+## Submission completeness audit and c3 BEFORE recovery (2026-12-07, UTC+7)
+
+Recovered the two genuine c3 BEFORE ZIPs from peer branch feature/trai-annotation-c3 at
+a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51. Cleaned personal/server metadata only and verified annotation payload
+was unchanged. Their XML hashes differ from previously received Downloads sources, so provenance is recorded
+separately; they were not substituted for missing AFTER snapshots.
+
+Available BEFORE replay with c1+c3 and supplied manifest: 960 state frames, 400 landmark points, 8 faces,
+zero normalization issues; checker 4 flags (2 error, 2 review), zero blockers. c2 and four c2 images remain absent.
+
+Submission inventory: BEFORE 4/6 ZIPs, AFTER 2/6 ZIPs, overlap 2/2 ZIPs, total **8/14**.
+Six source exports and full-group normalized AFTER remain unavailable. SUBMISSION_CHECK.md and
+qc/submission_readiness.json name the exact missing files. Hold is a valid quality decision; missing file coverage,
+not the word Hold, prevents claiming that this is a complete final submission.

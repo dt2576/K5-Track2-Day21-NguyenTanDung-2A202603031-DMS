@@ -158,5 +158,23 @@
     "sha256": "37075237ddf2c72944724484d07476662b945910d5e312d0e8e1d02260ad83e8",
     "kind": "supplied_group_manifest",
     "clean_sha256": "4dfaf2de2ee90d2b8f9766aaa50066b4665cc3c03f82cdcfa7cf00f6255bca8a"
+  },
+  {
+    "file": "git:feature/trai-annotation-c3/submission/exports/before/day21-g01-state-g01-c3.zip",
+    "kind": "recovered_c3_before_from_peer_branch",
+    "source_commit": "a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51",
+    "sha256": "0e74b442d13fa74c5a3a9b665834d9183d83f07d080c5561e3bf4f34087ba7b4",
+    "xml_sha256": "d094d9165cf5e5a9fc054a9ac55dc3b2cd556710299a693846facd4893384a91",
+    "clean_xml_sha256": "97a0f3d5fe3e72623cf44d23648be8a38720436b810d8f50cb12efd798b6ef1f",
+    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export."
+  },
+  {
+    "file": "git:feature/trai-annotation-c3/submission/exports/before/day21-g01-landmark-g01-c3.zip",
+    "kind": "recovered_c3_before_from_peer_branch",
+    "source_commit": "a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51",
+    "sha256": "59cad9234e5ed4eff21cfbe3ab11a59d971dc655f75b408a847dbcbac226040b",
+    "xml_sha256": "ca9c92c4ea369867bcd5375e5bab39aa18b22b5c0792dcc4cb041cdbf56b20b0",
+    "clean_xml_sha256": "975142dda2b4af00b1cf56d00814657549ac4a19962675c27a687286bcbaf933",
+    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export."
   }
 ]

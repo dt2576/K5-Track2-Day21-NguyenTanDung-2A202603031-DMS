@@ -79,3 +79,5 @@ chưa có số lỗi xác nhận theo tầng hoặc lần replay toàn nhóm t�
 qc_summary.json ghi rõ là đánh giá bàn giao, không giả làm kết quả qc CLI từ YAML đã review đủ.
 Không ghi unknown thành 0, không phát hành chỉ vì hết error tự động. CVAT cục bộ không kết nối được;
 không có thao tác ghi server. Tests và rehearsal offline được ghi riêng trong TEST_RESULTS.md.
+
+Cập nhật rà bộ nộp: khôi phục thêm 2 ZIP c3 BEFORE từ nhánh Trại, đã chuẩn hóa cùng c1 BEFORE thành 960 frame, 400 điểm/8 face, không có blocker ánh xạ. Đây là nguồn Git được ghi riêng, không thay snapshot AFTER. Bộ hiện có 8/14 ZIP; sáu file thiếu và các đầu ra còn chờ được liệt kê trong SUBMISSION_CHECK.md. Hold không tự làm bài không nộp được; thiếu nguồn để tái lập mới là vấn đề đóng gói hiện tại.

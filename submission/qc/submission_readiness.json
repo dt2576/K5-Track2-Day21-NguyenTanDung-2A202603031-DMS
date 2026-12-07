@@ -1,0 +1,36 @@
+{
+  "ready_for_submission": false,
+  "zip_counts": {
+    "before": {
+      "expected": 6,
+      "present": 4
+    },
+    "after": {
+      "expected": 6,
+      "present": 2
+    },
+    "overlap": {
+      "expected": 2,
+      "present": 2
+    }
+  },
+  "missing_export_files": [
+    "exports/before/day21-g01-state-g01-c2.zip",
+    "exports/before/day21-g01-landmark-g01-c2.zip",
+    "exports/after/day21-g01-state-g01-c2.zip",
+    "exports/after/day21-g01-landmark-g01-c2.zip",
+    "exports/after/day21-g01-state-g01-c3.zip",
+    "exports/after/day21-g01-landmark-g01-c3.zip"
+  ],
+  "group_normalized_after_missing": [
+    "normalized/states.csv",
+    "normalized/landmarks.csv",
+    "normalized/faces.csv",
+    "normalized/events.csv",
+    "normalized/unknown.csv",
+    "normalized/normalization_report.json"
+  ],
+  "qc_form_unsigned_rows": 52,
+  "qc_decision": "Hold",
+  "note": "Hold itself is a legitimate QC outcome and does not imply files are incomplete. This package is structurally incomplete because six source ZIPs and full-group normalized output are missing. Do not invent labels or substitute BEFORE for unavailable AFTER snapshots."
+}
