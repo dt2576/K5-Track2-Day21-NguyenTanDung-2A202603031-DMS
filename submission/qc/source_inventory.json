@@ -166,7 +166,8 @@
     "sha256": "0e74b442d13fa74c5a3a9b665834d9183d83f07d080c5561e3bf4f34087ba7b4",
     "xml_sha256": "d094d9165cf5e5a9fc054a9ac55dc3b2cd556710299a693846facd4893384a91",
     "clean_xml_sha256": "97a0f3d5fe3e72623cf44d23648be8a38720436b810d8f50cb12efd798b6ef1f",
-    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export."
+    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export.",
+    "superseded_in_current_exports": true
   },
   {
     "file": "git:feature/trai-annotation-c3/submission/exports/before/day21-g01-landmark-g01-c3.zip",
@@ -175,6 +176,19 @@
     "sha256": "59cad9234e5ed4eff21cfbe3ab11a59d971dc655f75b408a847dbcbac226040b",
     "xml_sha256": "ca9c92c4ea369867bcd5375e5bab39aa18b22b5c0792dcc4cb041cdbf56b20b0",
     "clean_xml_sha256": "975142dda2b4af00b1cf56d00814657549ac4a19962675c27a687286bcbaf933",
-    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export."
+    "note": "Distinct XML metadata hash from original Downloads input; BEFORE source only. Not substituted for missing AFTER export.",
+    "superseded_in_current_exports": true
+  },
+  {
+    "file": "report_c3.html",
+    "kind": "supplied_peer_report",
+    "sha256": "391118480dcb1fa73ca6326d7b0a217245f30ad6e29d3d4e1eefa8b4006c6bdb",
+    "public_copy": "qc/reviews/report_c3.html"
+  },
+  {
+    "file": "review_c2_for_quang.html",
+    "kind": "supplied_peer_report",
+    "sha256": "7e0c1aa8ca99350511e7c56136b95c5869d863100d8dd89f905e810b08bd5830",
+    "public_copy": "qc/reviews/review_c2_for_quang.html"
   }
 ]

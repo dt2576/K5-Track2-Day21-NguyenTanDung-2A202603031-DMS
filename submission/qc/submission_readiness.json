@@ -1,36 +1,30 @@
 {
-  "ready_for_submission": false,
+  "ready_for_submission": true,
+  "submission_files_complete": true,
   "zip_counts": {
     "before": {
       "expected": 6,
-      "present": 4
+      "present": 6
     },
     "after": {
       "expected": 6,
-      "present": 2
+      "present": 6
     },
     "overlap": {
       "expected": 2,
       "present": 2
     }
   },
-  "missing_export_files": [
-    "exports/before/day21-g01-state-g01-c2.zip",
-    "exports/before/day21-g01-landmark-g01-c2.zip",
-    "exports/after/day21-g01-state-g01-c2.zip",
-    "exports/after/day21-g01-landmark-g01-c2.zip",
-    "exports/after/day21-g01-state-g01-c3.zip",
-    "exports/after/day21-g01-landmark-g01-c3.zip"
-  ],
-  "group_normalized_after_missing": [
-    "normalized/states.csv",
-    "normalized/landmarks.csv",
-    "normalized/faces.csv",
-    "normalized/events.csv",
-    "normalized/unknown.csv",
-    "normalized/normalization_report.json"
-  ],
-  "qc_form_unsigned_rows": 52,
-  "qc_decision": "Hold",
-  "note": "Hold itself is a legitimate QC outcome and does not imply files are incomplete. This package is structurally incomplete because six source ZIPs and full-group normalized output are missing. Do not invent labels or substitute BEFORE for unavailable AFTER snapshots."
+  "missing_export_files": [],
+  "group_normalized_after_missing": [],
+  "qc_form_blank_rows": 0,
+  "qc_form_results": {
+    "pass": 21,
+    "fail": 32,
+    "n/a": 1
+  },
+  "quality_release_ready": false,
+  "qc_decision": "Rework (batch)",
+  "review_complete": false,
+  "note": "Complete snapshot for lab submission with documented rework findings; not a released/fully correct dataset. Fail rows distinguish defects from missing approval evidence."
 }

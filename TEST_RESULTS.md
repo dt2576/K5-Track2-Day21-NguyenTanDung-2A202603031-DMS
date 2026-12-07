@@ -310,3 +310,33 @@ Submission inventory: BEFORE 4/6 ZIPs, AFTER 2/6 ZIPs, overlap 2/2 ZIPs, total *
 Six source exports and full-group normalized AFTER remain unavailable. SUBMISSION_CHECK.md and
 qc/submission_readiness.json name the exact missing files. Hold is a valid quality decision; missing file coverage,
 not the word Hold, prevents claiming that this is a complete final submission.
+
+## Complete 14-ZIP group submission replay (2026-12-07, UTC+7)
+
+The user re-supplied all eight c2/c3 ZIPs and two peer reports. Original inputs are now retained in ignored
+exports/received-group/{before,after,overlap}; 14 canonical raw ZIPs plus receipts prevent losing working inputs.
+The provided HTML is evidence, not authority to perform server actions. Public copies remove personal/server
+metadata only. The complete pipeline preserves annotation payloads and verifies raw source hashes afterward.
+
+| Check | Result |
+|---|---|
+| Full `scripts.run_group_submission` pipeline | PASS: 6 BEFORE + 6 AFTER + 2 overlap, manifest valid, zero missing group exports |
+| BEFORE normalize/check | 1,440 states, 600 landmark points, 9 faces, 5 events; 9 flags (7 error, 2 review), zero blocker |
+| AFTER normalize/check | 1,440 states, 600 landmark points, 12 faces, 4 events; 6 review flags, zero error/blocker |
+| Overlap normalize/check | 480 states, 150 points, 3 faces; one pending-event review; missing non-overlap clips is expected |
+| CLI Agreement | 457/480 frames agree; event P/R/F1=1; 150/150 points in tolerance; NME=0.005122107008280638 |
+| Peer review vs current AFTER | 95 targeted state frames still differ from adopted Trại/Hùng decisions; 16 eye visibility points still occluded instead of outside; no labels modified |
+| Measured QC inputs | Separate targeted cohorts: state 95/95 errors before/after, visibility 16/16 before/after, event candidates 1/4 → 0/4; not representative population accuracy |
+| `dms_lab qc --before ... --input ... --out ...` | Rework (batch) both snapshots, reproduced from saved YAML. review_complete=false remains explicit; policy prioritizes measured rework thresholds |
+| Shared review log | 29 IDs: 12 fixed, 10 confirmed, 1 false_positive, 6 unresolved; root-cause duplicates not double-counted in cohorts |
+| QC form | 54 completed desk-audit rows: 21 pass, 32 fail, 1 n/a. Fail distinguishes confirmed defects from insufficient evidence; no independent pixel sign-off invented |
+| `scripts.verify_submission` | PASS: all required files, exact 14 ZIP set, normalized AFTER hashes match actual ZIP XML, valid manifests/forms, CLI QC output equals YAML policy, privacy checks |
+| Independent public-input replay | PASS: all five normalized CSVs byte-identical; BEFORE/AFTER summary JSONs identical; Agreement metric objects and QC decision identical |
+| Raw-source immutability | All 14 raw ZIP and two original manifest hashes unchanged |
+| `PYTHONUTF8=1; python -m pytest -q` | **78 passed, 7 skipped** |
+| `python -m dms_lab demo rehearse --mode offline` | **PASS**, fixture pipeline only |
+| `python -m dms_lab preflight --cvat off` | **24 checks: 3 FAIL, 5 WARN**. Manifest/schema pass; three LaPa images missing locally, prepared-video metadata and FFmpeg/ffprobe absent |
+
+Submission file coverage is now complete; quality release remains false. This is a reproducible lab snapshot with
+documented rework findings, not a claim that every label was fixed or visually validated. Actual media is deliberately
+excluded from the public repo. No CVAT write, merge to main, final tag change or LMS submission was performed.

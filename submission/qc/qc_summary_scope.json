@@ -1,0 +1,9 @@
+{
+  "producer": "python -m dms_lab qc with qc_input_before.yaml/qc_input_after.yaml",
+  "decision": "Rework (batch)",
+  "sampling": "Targeted reviewer-flagged cohorts: 95 state frames, 16 landmark visibility points, 4 event-duration candidates. These are separate denominators and are not representative batch accuracy estimates.",
+  "review_complete": false,
+  "policy_note": "qc.decide prioritizes measured Rework thresholds ahead of review_complete=false; remaining review cases are documented and do not imply Release.",
+  "rate_interpretation": "100% in the 95/16 cohorts means these deliberately selected unresolved defects still violate the adopted peer decisions; not that every batch frame or point is wrong.",
+  "qc_form_semantics": "Desk audit of evidence: fail can mean confirmed defect or insufficient evidence to approve. qc_form_dispositions.csv distinguishes the two; no pixel inspection by agent is claimed."
+}

@@ -1,0 +1,136 @@
+{
+  "scope": "Full g01 replay from all 14 received exports and supplied manifest",
+  "export_counts": {
+    "before": 6,
+    "after": 6,
+    "overlap": 2
+  },
+  "coverage_complete": true,
+  "raw_inputs_modified": false,
+  "provenance": [
+    {
+      "file": "clips.csv",
+      "raw_sha256": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
+      "clean_sha256": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82"
+    },
+    {
+      "file": "frame_map.csv",
+      "raw_sha256": "37075237ddf2c72944724484d07476662b945910d5e312d0e8e1d02260ad83e8",
+      "clean_sha256": "4dfaf2de2ee90d2b8f9766aaa50066b4665cc3c03f82cdcfa7cf00f6255bca8a"
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-state-g01-c1.zip",
+      "raw_sha256": "4778c8d187229125f3f62719cbb401b34bd98350afb71acd2fa2c162ffcfe8bc",
+      "raw_xml_sha256": "046e3cd41810173f596974c939adf7156a044bb392c948c80eefca0aa49fad4b",
+      "clean_xml_sha256": "80b9ecc5c877c512563415077b2f7732211deea61de5c16307236fb0710bb58b",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-landmark-g01-c1.zip",
+      "raw_sha256": "bcc522f22dd0f0e2aaba2745745cb631b6576541f0f5be79a7ef340020b88a98",
+      "raw_xml_sha256": "5d7bfeadcae0a81d3bd5f797891f59df6c85c883b7396fc2c35303b00045d9ee",
+      "clean_xml_sha256": "084d3caa771408bf7eb00702be808d7b04ff9eff136c6d2877e92018b347d97c",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-state-g01-c2.zip",
+      "raw_sha256": "fe988e0c5da3cea22d65a7a6be6d31df88408274afd41b6b9a9fa4b84aaff24f",
+      "raw_xml_sha256": "bb0a9012eb8e1273112853ef57122a80f9c6de7085ec3f36a895462cb2137741",
+      "clean_xml_sha256": "db46c8e276e60d1f13c9175d0c955af35e7d9aa22ac5aede4d8d687d177d15b2",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-landmark-g01-c2.zip",
+      "raw_sha256": "c58915083eb501539161ee04a8cf910440b3cfd1c5d3b35195cd53167e23f880",
+      "raw_xml_sha256": "99cada869a2b0cf650e02e156f1cce49fffcf5ded602e7a204da3e169a963e69",
+      "clean_xml_sha256": "541f3b0b607c1e49d1d3436f6c10a82218b00b4d7d38ef8b3d4738c941f0a4d2",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-state-g01-c3.zip",
+      "raw_sha256": "5e15b32edb781811254773f87bf8e7f6743baafd8bbd4daf04f65767b3309ce4",
+      "raw_xml_sha256": "81fc0d86ef23c36dfb15935340b3adcfd16c0947811004ba53d529ad65a08a1b",
+      "clean_xml_sha256": "97a0f3d5fe3e72623cf44d23648be8a38720436b810d8f50cb12efd798b6ef1f",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "before",
+      "file": "day21-g01-landmark-g01-c3.zip",
+      "raw_sha256": "2b1113512aa6f1729cbb21f2638c12b4d48681be5bd9ac896bbdce50cab45c7d",
+      "raw_xml_sha256": "706b85c50127fe831c44c7488de109819358392b40741af0aa606ce9f7d39aa3",
+      "clean_xml_sha256": "975142dda2b4af00b1cf56d00814657549ac4a19962675c27a687286bcbaf933",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-state-g01-c1.zip",
+      "raw_sha256": "4778c8d187229125f3f62719cbb401b34bd98350afb71acd2fa2c162ffcfe8bc",
+      "raw_xml_sha256": "046e3cd41810173f596974c939adf7156a044bb392c948c80eefca0aa49fad4b",
+      "clean_xml_sha256": "80b9ecc5c877c512563415077b2f7732211deea61de5c16307236fb0710bb58b",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-landmark-g01-c1.zip",
+      "raw_sha256": "1267e0542dc26f6eff4552fae80684aff40bbac30783431f41c14bfeb912f7ae",
+      "raw_xml_sha256": "9a877ff7558d93b9d7a47b71811b26c759e15a1fefb86681ca6263ee7b651322",
+      "clean_xml_sha256": "3079c420c9b297a67d1334424cb0b22eb50e88bd8106fb8386d7782bd6b6c81d",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-state-g01-c2.zip",
+      "raw_sha256": "108c5c22a401aa2ff25fb853c378c31f5fe3dfbd1ed7dcdbc5eec10174b7f291",
+      "raw_xml_sha256": "62670ae33fe75173c3a55e8b5941539638459cb2f0c46efd1105420944e19429",
+      "clean_xml_sha256": "756fafcbc608b73f9535f0cd70bddfa59f68bd412ebff87180736267f2855500",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-landmark-g01-c2.zip",
+      "raw_sha256": "0dd1e4e6341efcc391972ee51413b9dac13950888e212428813bb90a3ccc08fb",
+      "raw_xml_sha256": "2c612a1a4f427b445f862ea332d2466c791c6c054102df4ca61d3dba652ecd0e",
+      "clean_xml_sha256": "5f08d0f56d3c65b4c2bdd71d92bad860aa7590d16fab3cb2e61efe996c64a719",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-state-g01-c3.zip",
+      "raw_sha256": "5e15b32edb781811254773f87bf8e7f6743baafd8bbd4daf04f65767b3309ce4",
+      "raw_xml_sha256": "81fc0d86ef23c36dfb15935340b3adcfd16c0947811004ba53d529ad65a08a1b",
+      "clean_xml_sha256": "97a0f3d5fe3e72623cf44d23648be8a38720436b810d8f50cb12efd798b6ef1f",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "after",
+      "file": "day21-g01-landmark-g01-c3.zip",
+      "raw_sha256": "2b1113512aa6f1729cbb21f2638c12b4d48681be5bd9ac896bbdce50cab45c7d",
+      "raw_xml_sha256": "706b85c50127fe831c44c7488de109819358392b40741af0aa606ce9f7d39aa3",
+      "clean_xml_sha256": "975142dda2b4af00b1cf56d00814657549ac4a19962675c27a687286bcbaf933",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "overlap",
+      "file": "day21-g01-state-g01-c1-r2.zip",
+      "raw_sha256": "acbb52788989052b78e1b408a2253e3b20343761157e8a51d982864eda95187b",
+      "raw_xml_sha256": "74a6daedbb95320337c4d04b19cc594eca71506d8da4197c81ea02b01523b29d",
+      "clean_xml_sha256": "5c32eeb3b0ec79586990a7b2edde07725427641bcb304dff554b4ee3b475555c",
+      "annotation_payload_preserved": true
+    },
+    {
+      "stage": "overlap",
+      "file": "day21-g01-landmark-g01-c1-r2.zip",
+      "raw_sha256": "3c0719908e787483bbee8e158466467b59d7ebf2c85e0ddf5a3608899aec355d",
+      "raw_xml_sha256": "caa3f58e8576b6aa3b4c25f86de3252ca8c55045cb79187a610b1d576495fff8",
+      "clean_xml_sha256": "c95a5910eee0674aa7c227e7b004c575849028f14105a48a7307432f975231b1",
+      "annotation_payload_preserved": true
+    }
+  ],
+  "normalized_after": "normalized/",
+  "note": "Annotation payload unchanged; privacy metadata removed. Checker flags are not accuracy or a release decision."
+}

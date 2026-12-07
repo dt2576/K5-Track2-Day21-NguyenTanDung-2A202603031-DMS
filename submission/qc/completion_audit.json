@@ -1,58 +1,40 @@
 {
-  "scope": "Final independent checks using files available locally and latest GitHub branch inventory",
-  "repo_branches": [
-    "main",
-    "feature/trai-annotation-c3"
-  ],
-  "repo_heads": {
-    "main": "5b3bc37651cbbd344c39e441d0bed390de9776b3",
-    "feature/trai-annotation-c3": "a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51"
+  "scope": "Full group replay + attributed peer-review desk audit",
+  "raw_zip_count": 14,
+  "zip_counts": {
+    "before": 6,
+    "after": 6,
+    "overlap": 2
   },
-  "manifest_search": "No g01 clips.csv/frame_map.csv found among readable paths on D drive or relevant Downloads entries; demo/fixture manifests excluded. Some unrelated protected paths could not be read.",
-  "cvat_read_only_probe": "http://localhost:8080/api/server/about unavailable (ConnectionError); no login or writes attempted",
-  "peer_review_source": "Git branch feature/trai-annotation-c3 at a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51",
-  "peer_review_source_statuses": {
-    "confirmed": 18,
-    "unresolved": 2
+  "manifest_valid": true,
+  "frame_map_rows": 1452,
+  "normalized_after": {
+    "states": 1440,
+    "landmarks": 600,
+    "faces": 12
   },
-  "peer_review_imported_unique_rows": 15,
-  "review_log_rows": 29,
+  "group_flags": {
+    "before": 9,
+    "after": 6
+  },
   "review_log_statuses": {
-    "fixed": 7,
     "false_positive": 1,
-    "unresolved": 21
+    "fixed": 12,
+    "unresolved": 6,
+    "confirmed": 10
   },
-  "qc_form_completed": [
-    {
-      "clip_id": "g01-c1",
-      "item_id": "A1",
-      "result": "pass",
-      "basis": "480 explicit task-frame rows; one track; one attribute per configured state/event field; values in taxonomy enums"
-    },
-    {
-      "clip_id": "g01-c1",
-      "item_id": "B1",
-      "result": "pass",
-      "basis": "Manifest-normalized c1 event intervals inside 0..479; EVENT_RANGE no flags"
-    }
-  ],
-  "qc_form_incomplete_rows": 52,
-  "checked_at": "2026-12-07T22:17:53+07:00",
-  "caveat": "Author statuses preserved in source review; imported unresolved rows do not assert current AFTER defects. No visual sign-off or Release claim.",
-  "manifest_update": {
-    "status": "received and validated",
-    "clip_ids": [
-      "g01-c1",
-      "g01-c1r",
-      "g01-c2",
-      "g01-c2r",
-      "g01-c3",
-      "g01-c3r"
-    ],
-    "frame_map_rows": 1452,
-    "errors": [],
-    "server_task_ids_removed_in_public_copy": true
+  "qc_form_results": {
+    "pass": 21,
+    "fail": 32,
+    "n/a": 1
   },
-  "agreement_update": "Manifest-backed c1/overlap pipeline completed; qc/agreement.json added",
-  "decision_proposals": "qc/proposed_decisions.csv: one partial decision, two eye rework proposals, three eyebrow unresolved"
+  "qc_form_blank_rows": 0,
+  "review_complete": false,
+  "release_ready": false,
+  "submission_files_complete": true,
+  "quality_decision": "Rework (batch)",
+  "source_review": "Trai c2 review, Hung c1 decisions retained earlier, supplied report_c3.html, user confirms having viewed images",
+  "agent_inspected_pixels": false,
+  "no_cvat_writes": true,
+  "checked_at": "2026-12-07T22:46:36+07:00"
 }

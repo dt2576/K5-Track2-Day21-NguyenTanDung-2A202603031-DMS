@@ -1,31 +1,24 @@
-# Kiểm tra bộ bài nộp
+# Checklist bài nộp Day 21 — nhóm g01
 
-**Chưa đủ bộ file để nộp cuối: hiện có 8/14 ZIP.**
+**Đủ file để nộp snapshot lab. Kết luận chất lượng: Rework (batch), không phải Release.**
 
-`Hold` là kết luận chất lượng hợp lệ. Trở ngại tái lập hiện tại là sáu export dưới đây chưa có trong bộ nguồn hiện tại, không phải chỉ cần đổi chữ Hold thành Release.
+| Yêu cầu SUBMISSION.md | Kết quả |
+|---|---|
+| README, report, bảng đóng góp | Có, 5 thành viên |
+| clips.csv và frame_map.csv | Có, đúng g01, không server task ID |
+| 6 ZIP BEFORE | Có, 3 state + 3 landmark |
+| 6 ZIP AFTER | Có, 3 state + 3 landmark |
+| 2 ZIP overlap -r2 | Có, state c1 + 3 ảnh tổng hợp |
+| normalized AFTER đầy đủ | Có, 1.440 frame/600 điểm/12 face, không thiếu export |
+| Báo cáo trước/sau CSV/JSON/HTML | Có, tái sinh từ đúng ZIP sạch, 9 → 6 flag |
+| Review log | 29 ID có quyết định/căn cứ, không cộng trùng root |
+| Agreement | Có, CLI compare --intersect |
+| Phiếu QC | 54 dòng có kết quả, bằng chứng, reviewer/time; phân biệt fail vì lỗi và vì thiếu căn cứ |
+| QC summary và YAML trước/sau | Có, CLI qc thật, mẫu số review tách từng tầng |
+| Media, credentials, task/job ID server | Không đưa vào bộ public |
 
-| Lượt | ZIP hiện có | ZIP cần có |
-|---|---:|---:|
-| before | 4 | 6 |
-| after | 2 | 6 |
-| overlap | 2 | 2 |
+Đủ file không đồng nghĩa nhãn đạt Release. Các mục confirmed cần chủ task sửa và các unresolved cần chốt nếu muốn
+nghiệm thu chất lượng. Không thay đổi nhãn hoặc giả chữ ký review để làm mất các phát hiện.
 
-## Sáu file cần gửi lại
-
-- `exports/before/day21-g01-state-g01-c2.zip`
-- `exports/before/day21-g01-landmark-g01-c2.zip`
-- `exports/after/day21-g01-state-g01-c2.zip`
-- `exports/after/day21-g01-landmark-g01-c2.zip`
-- `exports/after/day21-g01-state-g01-c3.zip`
-- `exports/after/day21-g01-landmark-g01-c3.zip`
-
-Đây là các ZIP annotations-only của chủ task: Hương giữ c2, Trại giữ c3. Có thể gửi đúng các tên Downloads trước đây: c2 không có `(1)` là BEFORE, c2 có `(1)` là AFTER; c3 AFTER có tiền tố `day21-after-...`. Không cần gửi lại manifest hoặc c1/overlap.
-
-Hai ZIP c3 BEFORE được khôi phục từ nhánh `feature/trai-annotation-c3`, commit `a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51`. Metadata hash khác bản Downloads cũ, đã lưu nguồn riêng; không giả làm snapshot AFTER bị thiếu.
-
-## Sau khi có đủ sáu ZIP
-
-1. Làm sạch metadata, giữ nguyên payload nhãn; gom đủ 6 BEFORE + 6 AFTER + 2 overlap.
-2. Chạy normalize/check từ hai bộ ZIP đầy đủ và manifest; lưu toàn bộ normalized AFTER vào `submission/normalized/`.
-3. Chạy lại compare --intersect và cập nhật log/phiếu/quyết định QC. Giữ Hold nếu lỗi còn thực sự chưa giải quyết.
-4. Nhóm trưởng review/merge rồi gắn tag và nộp LMS theo SUBMISSION.md. Không tự merge/tag bộ nguồn thiếu.
+Nhóm trưởng review/merge, gắn tag day21-submission vào commit chốt rồi nộp link fork qua LMS theo SUBMISSION.md.
+Agent chỉ cập nhật nhánh Quang; không tự merge thay nhóm trưởng hoặc gửi LMS.

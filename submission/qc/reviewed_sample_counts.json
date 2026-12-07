@@ -1,0 +1,89 @@
+{
+  "sampling": "Targeted review cohorts selected because reviewers flagged them; rates describe these cohorts, not random-sample batch accuracy",
+  "units_never_combined": true,
+  "cases": [
+    {
+      "issue_id": "X_HEAD_STATE-23d7056f3e",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 25,
+      "before_errors": 25,
+      "after_errors": 25,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "X_HEAD_STATE-c8702cff2f",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 19,
+      "before_errors": 19,
+      "after_errors": 19,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "X_HEAD_STATE-ebc9dd913b",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 18,
+      "before_errors": 18,
+      "after_errors": 18,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "X_TRACK_OBSERVATION-ab1ba680b2",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 8,
+      "before_errors": 8,
+      "after_errors": 8,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "X_EYE_STATE-e2215ff45c",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 20,
+      "before_errors": 20,
+      "after_errors": 20,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "X_EYE_STATE-a66c17864e",
+      "source": "qc/reviews/trai-c2-review.csv",
+      "unit": "state_frame",
+      "sample_n": 3,
+      "before_errors": 3,
+      "after_errors": 3,
+      "reference_basis": "Provided confirmed peer decision; source observations adopted for this targeted review, no independent pixel inspection claimed"
+    },
+    {
+      "issue_id": "c1-adjudication-146-147",
+      "source": "qc/decision_application_audit.json",
+      "unit": "state_frame",
+      "sample_n": 2,
+      "before_errors": 2,
+      "after_errors": 2,
+      "reference_basis": "Two Hung decisions explicitly recorded earlier: eyes_closed_event=unknown; no full 46-row re-audit claimed"
+    },
+    {
+      "issue_id": "X_EYE_VISIBILITY-af9da3ce2d",
+      "source": "qc/reviews/trai-c2-review.csv + user review statement",
+      "unit": "landmark_visibility_point",
+      "sample_n": 16,
+      "before_errors": 16,
+      "after_errors": 16,
+      "reference_basis": "Adopt peer finding: eyelid boundary not visible behind dark sunglasses -> outside; not coordinate/NME accuracy"
+    }
+  ],
+  "state_sample_n": 95,
+  "state_before_errors": 95,
+  "state_after_errors": 95,
+  "landmark_sample_n": 16,
+  "landmark_before_errors": 16,
+  "landmark_after_errors": 16,
+  "event_sample_n": 4,
+  "event_before_errors": 1,
+  "event_after_errors": 0,
+  "event_basis": "Union of non-pending BEFORE event candidates: 3 valid threshold runs plus short phone candidate; same four candidates assessed AFTER, phone removed; one pending excluded each snapshot",
+  "reference_limit": "Peer-review/adjudication reference only, no instructor gold; three eyebrow clusters, gaze target and lip position remain unresolved"
+}

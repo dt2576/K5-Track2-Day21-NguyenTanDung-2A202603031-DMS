@@ -1,0 +1,55 @@
+clip_id,item_id,result,result_basis,evidence
+g01-c1,A1,pass,serialized_check,"480 source frame/clip, khong SCHEMA_ENUM/MISSING_FIELD; enum va uniqueness da kiem tu normalized/export."
+g01-c1,A2,pass,peer_review_sample,"Mau 23 frame bat dong c1 da co phan xu Hung; cac lua chon eye theo Dung duoc chap nhan trong mau, khong dai dien accuracy ca clip."
+g01-c1,A3,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c1,A4,pass,manifest_check,Manifest ghi synthetic_rgb cho c1/c3 va simulated_gray cho c2; khong goi anh xam la NIR. Chi xac nhan thong tin manifest.
+g01-c1,A5,pass,serialized_check,"468..479 co can_review=true, review_reason=partial_event; cac unknown co reason, khong UNKNOWN_NO_REASON. Khong thay the review pixel toan clip."
+g01-c1,A6,fail,insufficient_evidence,"Group/50 ID AFTER da dung; longmayphai c1r con 3 occluded + 2 outside, reason pose; chua co quan sat duong vien de ky visibility."
+g01-c1,A7,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c1,A8,fail,insufficient_evidence,Manifest co license_id/permission_ref; chua du chung cu rieng ve dung mat duoc chi dinh de chap nhan tron muc correct-driver + permission. Khong ket luan vi pham quyen.
+g01-c1,B1,pass,manifest_check,Event nam trong source frame 0..479 theo frame_map goc; check khong EVENT_RANGE.
+g01-c1,B2,pass,serialized_check,"AFTER khong event ngan giua clip; c2 phone 29 frame da false; partial c1 12 frame giu pending va loai khoi positive. Chi kiem threshold, khong FN."
+g01-c1,B3,pass,annotator_agreement,"Overlap c1: hai event matched, boundary violations=0 voi tolerance 3 frame; mot end lech 1 frame. Co phan xu frame 34; khong gold accuracy."
+g01-c1,B4,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c1,B5,pass,serialized_check,"XML export annotation-only da normalize/check, khong EVENT_OVERLAP/EXPORT_CONFLICT; xac nhan snapshot export, khong xac nhan trang thai live server."
+g01-c1,B6,fail,confirmed_defect,Partial 468..479 da dung; eyes_closed_event tai 146..147 van false thay vi unknown theo quyet dinh Hung.
+g01-c1,B7,pass,reproducibility_check,"Rebuild tu 14 ZIP da lam sach; payload nhan khong doi, schema/manifest hash luu trong normalization_report va group_pipeline_validation."
+g01-c1r,A6,fail,insufficient_evidence,"Group/50 ID AFTER da dung; longmayphai c1r con 3 occluded + 2 outside, reason pose; chua co quan sat duong vien de ky visibility."
+g01-c1r,A7,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c1r,A8,fail,insufficient_evidence,Manifest co license_id/permission_ref; chua du chung cu rieng ve dung mat duoc chi dinh de chap nhan tron muc correct-driver + permission. Khong ket luan vi pham quyen.
+g01-c2,A1,pass,serialized_check,"480 source frame/clip, khong SCHEMA_ENUM/MISSING_FIELD; enum va uniqueness da kiem tu normalized/export."
+g01-c2,A2,fail,confirmed_defect,"Review Trai + normalized AFTER: eye van half tai 311..330 va 334..336, khac quyet dinh open/closed; 23 frame trong cohort."
+g01-c2,A3,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c2,A4,pass,manifest_check,Manifest ghi synthetic_rgb cho c1/c3 va simulated_gray cho c2; khong goi anh xam la NIR. Chi xac nhan thong tin manifest.
+g01-c2,A5,fail,confirmed_defect,Review Trai: doan mat mat 118..125 chua dat outside; AFTER van visible_track=1; can ra soat flag/reason khi mat bang chung.
+g01-c2,A6,fail,confirmed_defect,"Group/50 ID AFTER da dung; 16 diem hai mat LaPa van occluded sau kinh toi, khac quyet dinh outside theo review Trai. Co A6 fail cho visibility, khong dem lai loi group."
+g01-c2,A7,fail,insufficient_evidence,"Review Trai ve p30,p31,p36,p38..p40 van unresolved; chua co reference vi tri de tinh loi coordinate. Khong doi agreement thanh accuracy."
+g01-c2,A8,fail,confirmed_defect,"Review nguon yeu cau driver_id=drv-g01, AFTER van drv-g01-c2. Manifest permission refs co, nhung ID chua theo quyet dinh review."
+g01-c2,B1,pass,manifest_check,Event nam trong source frame 0..479 theo frame_map goc; check khong EVENT_RANGE.
+g01-c2,B2,pass,serialized_check,"AFTER khong event ngan giua clip; c2 phone 29 frame da false; partial c1 12 frame giu pending va loai khoi positive. Chi kiem threshold, khong FN."
+g01-c2,B3,n/a,not_applicable,AFTER khong co positive event c2 de danh gia bien; phone 29 frame khong du nguong. Khong suy ra khong co missed event.
+g01-c2,B4,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c2,B5,pass,serialized_check,"XML export annotation-only da normalize/check, khong EVENT_OVERLAP/EXPORT_CONFLICT; xac nhan snapshot export, khong xac nhan trang thai live server."
+g01-c2,B6,fail,confirmed_defect,Review Trai xac nhan mat khong quan sat duoc 118..125; AFTER van visible_track=1. Khong forward-fill khi mat mat.
+g01-c2,B7,pass,reproducibility_check,"Rebuild tu 14 ZIP da lam sach; payload nhan khong doi, schema/manifest hash luu trong normalization_report va group_pipeline_validation."
+g01-c2r,A6,fail,confirmed_defect,"Group/50 ID AFTER da dung; 16 diem hai mat LaPa van occluded sau kinh toi, khac quyet dinh outside theo review Trai. Co A6 fail cho visibility, khong dem lai loi group."
+g01-c2r,A7,fail,insufficient_evidence,"Review Trai ve p30,p31,p36,p38..p40 van unresolved; chua co reference vi tri de tinh loi coordinate. Khong doi agreement thanh accuracy."
+g01-c2r,A8,fail,insufficient_evidence,Manifest co license_id/permission_ref; chua du chung cu rieng ve dung mat duoc chi dinh de chap nhan tron muc correct-driver + permission. Khong ket luan vi pham quyen.
+g01-c3,A1,pass,serialized_check,"480 source frame/clip, khong SCHEMA_ENUM/MISSING_FIELD; enum va uniqueness da kiem tu normalized/export."
+g01-c3,A2,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,A3,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,A4,pass,manifest_check,Manifest ghi synthetic_rgb cho c1/c3 va simulated_gray cho c2; khong goi anh xam la NIR. Chi xac nhan thong tin manifest.
+g01-c3,A5,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,A6,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,A7,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,A8,fail,insufficient_evidence,Manifest co license_id/permission_ref; chua du chung cu rieng ve dung mat duoc chi dinh de chap nhan tron muc correct-driver + permission. Khong ket luan vi pham quyen.
+g01-c3,B1,pass,manifest_check,Event nam trong source frame 0..479 theo frame_map goc; check khong EVENT_RANGE.
+g01-c3,B2,pass,serialized_check,"AFTER khong event ngan giua clip; c2 phone 29 frame da false; partial c1 12 frame giu pending va loai khoi positive. Chi kiem threshold, khong FN."
+g01-c3,B3,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,B4,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,B5,pass,serialized_check,"XML export annotation-only da normalize/check, khong EVENT_OVERLAP/EXPORT_CONFLICT; xac nhan snapshot export, khong xac nhan trang thai live server."
+g01-c3,B6,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3,B7,pass,reproducibility_check,"Rebuild tu 14 ZIP da lam sach; payload nhan khong doi, schema/manifest hash luu trong normalization_report va group_pipeline_validation."
+g01-c3r,A6,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3r,A7,fail,insufficient_evidence,"Chua co reference/quan sat pixel cu the de chap nhan muc nay; fail tai gate bang chung, khong tu suy ra moi nhan sai."
+g01-c3r,A8,fail,insufficient_evidence,Manifest co license_id/permission_ref; chua du chung cu rieng ve dung mat duoc chi dinh de chap nhan tron muc correct-driver + permission. Khong ket luan vi pham quyen.

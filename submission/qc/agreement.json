@@ -1,6 +1,6 @@
 {
-  "reference": "work\\quang-manifest-v4\\work\\after",
-  "prediction": "work\\quang-manifest-v4\\work\\overlap",
+  "reference": "submission\\normalized",
+  "prediction": "work\\group-final\\overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {

@@ -1,5 +1,5 @@
 {
-  "basis": "Supplied reports, with c1/c2/c3 main XML hashes matched to report versions; no manifest-verified normalize/check rerun",
+  "basis": "Full manifest-backed replay of 14 current sanitized ZIPs; regenerated group reports and normalized AFTER",
   "flags_before": 9,
   "flags_after": 6,
   "disappeared": 8,
@@ -7,9 +7,10 @@
   "remaining": 1,
   "xml_verified_fixed_flags": 7,
   "review_log_statuses": {
-    "fixed": 7,
     "false_positive": 1,
-    "unresolved": 21
+    "fixed": 12,
+    "unresolved": 6,
+    "confirmed": 10
   },
   "units_before": {
     "clips": 3,
@@ -46,5 +47,8 @@
     "agreement": "qc/agreement.json",
     "scope": "c1 main and replica only; group 9->6 reports retained separately"
   },
-  "decision_proposals": "qc/proposed_decisions.csv: one partial decision, two eye rework proposals, three eyebrow unresolved"
+  "decision_proposals": "qc/proposed_decisions.csv: one partial decision, two eye rework proposals, three eyebrow unresolved",
+  "reviewed_sample_counts": "qc/reviewed_sample_counts.json",
+  "qc_decision": "Rework (batch)",
+  "qc_decision_scope": "Targeted source-review cohorts, not random-sample batch accuracy"
 }
