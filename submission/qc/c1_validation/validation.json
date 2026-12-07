@@ -1,0 +1,154 @@
+{
+  "scope": "Manifest-backed c1 main/independent comparison only; not a complete group export",
+  "group_export_coverage_complete": false,
+  "blockers": [
+    "EXPORT_COVERAGE: c2/c3 original export ZIPs not present in this replay; prior supplied group reports retained separately"
+  ],
+  "manifest_errors": [],
+  "manifest_clips": [
+    "g01-c1",
+    "g01-c1r",
+    "g01-c2",
+    "g01-c2r",
+    "g01-c3",
+    "g01-c3r"
+  ],
+  "frame_map_rows": 1452,
+  "normalization_counts": {
+    "before": {
+      "states": 480,
+      "events": 3,
+      "unknown": 1,
+      "landmarks": 200,
+      "faces": 4
+    },
+    "after": {
+      "states": 480,
+      "events": 3,
+      "unknown": 1,
+      "landmarks": 200,
+      "faces": 4
+    },
+    "overlap": {
+      "states": 480,
+      "events": 3,
+      "unknown": 4,
+      "landmarks": 150,
+      "faces": 3
+    }
+  },
+  "not_exported": {
+    "before": {
+      "clips": [
+        "g01-c2",
+        "g01-c3"
+      ],
+      "images": [
+        "g01-c2_f00057.png",
+        "g01-c2_f00179.png",
+        "g01-c2_f00274.png",
+        "g01-c2r_lapa_9241149237_0.jpg",
+        "g01-c3_f00095.png",
+        "g01-c3_f00170.png",
+        "g01-c3_f00217.png",
+        "g01-c3r_lapa_3499930831_0.jpg"
+      ]
+    },
+    "after": {
+      "clips": [
+        "g01-c2",
+        "g01-c3"
+      ],
+      "images": [
+        "g01-c2_f00057.png",
+        "g01-c2_f00179.png",
+        "g01-c2_f00274.png",
+        "g01-c2r_lapa_9241149237_0.jpg",
+        "g01-c3_f00095.png",
+        "g01-c3_f00170.png",
+        "g01-c3_f00217.png",
+        "g01-c3r_lapa_3499930831_0.jpg"
+      ]
+    },
+    "overlap": {
+      "clips": [
+        "g01-c2",
+        "g01-c3"
+      ],
+      "images": [
+        "g01-c1r_lapa_3955689260_0.jpg",
+        "g01-c2_f00057.png",
+        "g01-c2_f00179.png",
+        "g01-c2_f00274.png",
+        "g01-c2r_lapa_9241149237_0.jpg",
+        "g01-c3_f00095.png",
+        "g01-c3_f00170.png",
+        "g01-c3_f00217.png",
+        "g01-c3r_lapa_3499930831_0.jpg"
+      ]
+    }
+  },
+  "provenance": [
+    {
+      "file": "clips.csv",
+      "raw_sha256": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
+      "clean_sha256": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82"
+    },
+    {
+      "file": "frame_map.csv",
+      "raw_sha256": "37075237ddf2c72944724484d07476662b945910d5e312d0e8e1d02260ad83e8",
+      "clean_sha256": "4dfaf2de2ee90d2b8f9766aaa50066b4665cc3c03f82cdcfa7cf00f6255bca8a"
+    },
+    {
+      "file": "day21-g01-state-g01-c1.zip",
+      "stage": "before",
+      "raw_sha256": "4778c8d187229125f3f62719cbb401b34bd98350afb71acd2fa2c162ffcfe8bc",
+      "raw_xml_sha256": "046e3cd41810173f596974c939adf7156a044bb392c948c80eefca0aa49fad4b",
+      "clean_xml_sha256": "80b9ecc5c877c512563415077b2f7732211deea61de5c16307236fb0710bb58b",
+      "annotation_payload_preserved": true
+    },
+    {
+      "file": "day21-g01-landmark-g01-c1.zip",
+      "stage": "before",
+      "raw_sha256": "bcc522f22dd0f0e2aaba2745745cb631b6576541f0f5be79a7ef340020b88a98",
+      "raw_xml_sha256": "5d7bfeadcae0a81d3bd5f797891f59df6c85c883b7396fc2c35303b00045d9ee",
+      "clean_xml_sha256": "084d3caa771408bf7eb00702be808d7b04ff9eff136c6d2877e92018b347d97c",
+      "annotation_payload_preserved": true
+    },
+    {
+      "file": "day21-g01-state-g01-c1 (1).zip",
+      "stage": "after",
+      "raw_sha256": "4778c8d187229125f3f62719cbb401b34bd98350afb71acd2fa2c162ffcfe8bc",
+      "raw_xml_sha256": "046e3cd41810173f596974c939adf7156a044bb392c948c80eefca0aa49fad4b",
+      "clean_xml_sha256": "80b9ecc5c877c512563415077b2f7732211deea61de5c16307236fb0710bb58b",
+      "annotation_payload_preserved": true
+    },
+    {
+      "file": "day21-g01-landmark-g01-c1 (1).zip",
+      "stage": "after",
+      "raw_sha256": "1267e0542dc26f6eff4552fae80684aff40bbac30783431f41c14bfeb912f7ae",
+      "raw_xml_sha256": "9a877ff7558d93b9d7a47b71811b26c759e15a1fefb86681ca6263ee7b651322",
+      "clean_xml_sha256": "3079c420c9b297a67d1334424cb0b22eb50e88bd8106fb8386d7782bd6b6c81d",
+      "annotation_payload_preserved": true
+    },
+    {
+      "file": "day21-g01-state-g01-c1-r2.zip",
+      "stage": "overlap",
+      "raw_sha256": "acbb52788989052b78e1b408a2253e3b20343761157e8a51d982864eda95187b",
+      "raw_xml_sha256": "74a6daedbb95320337c4d04b19cc594eca71506d8da4197c81ea02b01523b29d",
+      "clean_xml_sha256": "5c32eeb3b0ec79586990a7b2edde07725427641bcb304dff554b4ee3b475555c",
+      "annotation_payload_preserved": true
+    },
+    {
+      "file": "day21-g01-landmark-g01-c1-r2.zip",
+      "stage": "overlap",
+      "raw_sha256": "3c0719908e787483bbee8e158466467b59d7ebf2c85e0ddf5a3608899aec355d",
+      "raw_xml_sha256": "caa3f58e8576b6aa3b4c25f86de3252ca8c55045cb79187a610b1d576495fff8",
+      "clean_xml_sha256": "c95a5910eee0674aa7c227e7b004c575849028f14105a48a7307432f975231b1",
+      "annotation_payload_preserved": true
+    }
+  ],
+  "permission_scope": "License/permission references present in supplied manifest; original licensing evidence/media not inspected",
+  "raw_inputs_modified": false,
+  "note": "Privacy cleaning removed personal metadata and server task/job identifiers only; all annotation payloads preserved."
+}

@@ -1,0 +1,23 @@
+layers:
+- name: A_state_frames_targeted_review
+  sample_n: 95
+  confirmed_errors: 95
+- name: A_landmark_visibility_targeted_review
+  sample_n: 16
+  confirmed_errors: 16
+- name: B_event_duration_candidates
+  sample_n: 4
+  confirmed_errors: 1
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+notes:
+- Reference = provided peer review and explicit Hung decisions, adopted for the assessed
+  cohorts; no gold accuracy claim.
+- Targeted sample chosen from flagged cases, not a representative batch error estimate.
+- 'review_complete=false: additional gaze/lip/eyebrow cases still unresolved.'
+- Permission flag means supplied manifest contains required license/permission references;
+  original licensing documents/media not independently inspected.
+- Known errors require rework; no labels changed by this QA process.

@@ -1,0 +1,40 @@
+{
+  "scope": "Full group replay + attributed peer-review desk audit",
+  "raw_zip_count": 14,
+  "zip_counts": {
+    "before": 6,
+    "after": 6,
+    "overlap": 2
+  },
+  "manifest_valid": true,
+  "frame_map_rows": 1452,
+  "normalized_after": {
+    "states": 1440,
+    "landmarks": 600,
+    "faces": 12
+  },
+  "group_flags": {
+    "before": 9,
+    "after": 6
+  },
+  "review_log_statuses": {
+    "false_positive": 1,
+    "fixed": 12,
+    "unresolved": 6,
+    "confirmed": 10
+  },
+  "qc_form_results": {
+    "pass": 21,
+    "fail": 32,
+    "n/a": 1
+  },
+  "qc_form_blank_rows": 0,
+  "review_complete": false,
+  "release_ready": false,
+  "submission_files_complete": true,
+  "quality_decision": "Rework (batch)",
+  "source_review": "Trai c2 review, Hung c1 decisions retained earlier, supplied report_c3.html, user confirms having viewed images",
+  "agent_inspected_pixels": false,
+  "no_cvat_writes": true,
+  "checked_at": "2026-12-07T22:46:36+07:00"
+}

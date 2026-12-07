@@ -1,0 +1,27 @@
+{
+  "submission_files_complete": true,
+  "export_counts": {
+    "before": 6,
+    "after": 6,
+    "overlap": 2
+  },
+  "normalized_counts": {
+    "states": 1440,
+    "landmarks": 600,
+    "faces": 12
+  },
+  "review_statuses": {
+    "false_positive": 1,
+    "fixed": 12,
+    "unresolved": 6,
+    "confirmed": 10
+  },
+  "qc_form_results": {
+    "pass": 21,
+    "fail": 32,
+    "n/a": 1
+  },
+  "qc_decision": "Rework (batch)",
+  "quality_release_ready": false,
+  "note": "Completeness audit only; does not invent visual sign-off or turn agreement into accuracy."
+}
