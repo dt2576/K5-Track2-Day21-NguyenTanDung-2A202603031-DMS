@@ -1,0 +1,14 @@
+clip_id,driver_id,field,start,end,reason
+g01-c1,drv-g01,eye,140,147,asymmetric
+g01-c2,drv-g01-c2,eye_left,118,125,missing_frame
+g01-c2,drv-g01-c2,eye_right,118,125,missing_frame
+g01-c2,drv-g01-c2,eye,118,125,missing_frame
+g01-c2,drv-g01-c2,mouth,118,125,missing_frame
+g01-c2,drv-g01-c2,head,118,125,missing_frame
+g01-c2,drv-g01-c2,gaze,118,125,missing_frame
+g01-c3,drv-g01,gaze,15,29,ambiguous_target
+g01-c3,drv-g01,gaze,217,246,occlusion
+g01-c3,drv-g01,yawn_event,70,99,occlusion
+g01-c3,drv-g01,yawn_event,349,381,occlusion
+g01-c3,drv-g01,eyes_closed_event,164,177,occlusion
+g01-c3,drv-g01,eyes_closed_event,217,246,occlusion

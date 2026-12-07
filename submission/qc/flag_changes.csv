@@ -1,0 +1,15 @@
+issue_id,rule_id,clip_id,change,xml_fix_verified
+BAD_GROUP-03f1aa999b,BAD_GROUP,g01-c2r,disappeared,True
+BAD_GROUP-2ea820fea3,BAD_GROUP,g01-c2,disappeared,True
+BAD_GROUP-77b83def2d,BAD_GROUP,g01-c1r,disappeared,True
+BAD_GROUP-d88390ad3c,BAD_GROUP,g01-c2,disappeared,True
+BAD_GROUP-e3ed9adecb,BAD_GROUP,g01-c2,disappeared,True
+EVENT_DURATION-356c578ac4,EVENT_DURATION,g01-c2,disappeared,True
+EVENT_DURATION-af1e991e14,EVENT_DURATION,g01-c1,remaining,False
+MISSING_POINT_ID-9710ee2c33,MISSING_POINT_ID,g01-c1r,disappeared,True
+VISIBILITY_MIN-0fcbe79f1a,VISIBILITY_MIN,g01-c2r,new,False
+VISIBILITY_MIN-8e45081fbe,VISIBILITY_MIN,g01-c2r,new,False
+VISIBILITY_MIN-a27e2b58aa,VISIBILITY_MIN,g01-c2r,new,False
+VISIBILITY_MIN-b4e10728cc,VISIBILITY_MIN,g01-c2r,new,False
+VISIBILITY_MIN-bf3f63524c,VISIBILITY_MIN,g01-c1r,disappeared,False
+VISIBILITY_MIN-dc3e47d839,VISIBILITY_MIN,g01-c1r,new,False

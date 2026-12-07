@@ -1,0 +1,30 @@
+{
+  "ready_for_submission": true,
+  "submission_files_complete": true,
+  "zip_counts": {
+    "before": {
+      "expected": 6,
+      "present": 6
+    },
+    "after": {
+      "expected": 6,
+      "present": 6
+    },
+    "overlap": {
+      "expected": 2,
+      "present": 2
+    }
+  },
+  "missing_export_files": [],
+  "group_normalized_after_missing": [],
+  "qc_form_blank_rows": 0,
+  "qc_form_results": {
+    "pass": 21,
+    "fail": 32,
+    "n/a": 1
+  },
+  "quality_release_ready": false,
+  "qc_decision": "Rework (batch)",
+  "review_complete": false,
+  "note": "Complete snapshot for lab submission with documented rework findings; not a released/fully correct dataset. Fail rows distinguish defects from missing approval evidence."
+}

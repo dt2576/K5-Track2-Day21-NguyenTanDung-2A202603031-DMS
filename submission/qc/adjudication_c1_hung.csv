@@ -1,0 +1,47 @@
+﻿clip_id,frame,field,dung,hung,decision,reviewer,reason
+g01-c1,34,eye_left,half,closed,half,Hung,Chon dung: frame 34 ca 2 mat da he mo muc half giong frame 35 (khac closed o 32-33) theo guideline 4.1
+g01-c1,34,eye_right,half,closed,half,Hung,Chon dung: frame 34 ca 2 mat da he mo muc half giong frame 35 (khac closed o 32-33) theo guideline 4.1
+g01-c1,34,eye,half,closed,half,Hung,Chon dung: tong hop eye_left=half va eye_right=half -> eye=half theo guideline 4.1
+g01-c1,34,eyes_closed_event,false,true,false,Hung,Chon dung: doan eye=closed ket thuc tai frame 33 -> dat false tai end+1 (frame 34) theo guideline 4.2
+g01-c1,71,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,72,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,73,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,76,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,77,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,78,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,79,mouth,talk,other_open,talk,Hung,"Chon dung: 71-86 la chuoi chuyen dong mieng mo-khep nhip noi lien tuc (talk), khong tach vun thanh other_open"
+g01-c1,140,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,140,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,141,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,141,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,142,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,142,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,143,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,143,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,144,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,144,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,145,eye_left,closed,open,closed,Hung,Chon dung: mat trai da nham kin (closed) ngay tu frame 140 giong frame 146-147 trong khi mat phai open
+g01-c1,145,eye,unknown,open,unknown,Hung,Chon dung: eye_left=closed + eye_right=open (asymmetric) -> eye=unknown theo guideline 4.1
+g01-c1,146,eyes_closed_event,false,unknown,unknown,Hung,"Chon hung: eye=unknown do asymmetric (1 mat closed, 1 mat open) -> theo guideline 4.2 bang chung khong xac dinh thi event=unknown"
+g01-c1,147,eyes_closed_event,false,unknown,unknown,Hung,"Chon hung: eye=unknown do asymmetric (1 mat closed, 1 mat open) -> theo guideline 4.2 bang chung khong xac dinh thi event=unknown"
+g01-c1,190,eye_left,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,190,eye_right,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,190,eye,half,open,half,Hung,Chon dung: tong hop ca 2 mat half -> eye=half theo guideline 4.1
+g01-c1,191,eye_left,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,191,eye_right,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,191,eye,half,open,half,Hung,Chon dung: tong hop ca 2 mat half -> eye=half theo guideline 4.1
+g01-c1,192,eye_left,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,192,eye_right,half,open,half,Hung,"Chon dung: frame 190-192 ca 2 mat da khep muc half (giong frame 196, khac open o 189)"
+g01-c1,192,eye,half,open,half,Hung,Chon dung: tong hop ca 2 mat half -> eye=half theo guideline 4.1
+g01-c1,193,eye_left,closed,open,closed,Hung,Chon dung: frame 193-194 ca 2 mat da nham kin closed (giong frame 195)
+g01-c1,193,eye_right,closed,open,closed,Hung,Chon dung: frame 193-194 ca 2 mat da nham kin closed (giong frame 195)
+g01-c1,193,eye,closed,open,closed,Hung,Chon dung: tong hop ca 2 mat closed -> eye=closed theo guideline 4.1 (doan 3 frame < 16 nen event van false)
+g01-c1,194,eye_left,closed,open,closed,Hung,Chon dung: frame 193-194 ca 2 mat da nham kin closed (giong frame 195)
+g01-c1,194,eye_right,closed,open,closed,Hung,Chon dung: frame 193-194 ca 2 mat da nham kin closed (giong frame 195)
+g01-c1,194,eye,closed,open,closed,Hung,Chon dung: tong hop ca 2 mat closed -> eye=closed theo guideline 4.1 (doan 3 frame < 16 nen event van false)
+g01-c1,230,eye_left,half,open,half,Hung,"Chon dung: frame 230 ca 2 mat da chuyen sang half (giong frame 231-232, khac open o 229)"
+g01-c1,230,eye_right,half,open,half,Hung,"Chon dung: frame 230 ca 2 mat da chuyen sang half (giong frame 231-232, khac open o 229)"
+g01-c1,230,eye,half,open,half,Hung,Chon dung: tong hop ca 2 mat half -> eye=half theo guideline 4.1
+g01-c1,294,eye_right,half,closed,half,Hung,Chon dung: frame 294 mat phai da he mo muc half giong frame 295-296 (khac closed o 293)
+g01-c1,294,eye,half,unknown,half,Hung,Chon dung: ca 2 mat deu half -> eye=half theo guideline 4.1
+g01-c1,294,eyes_closed_event,false,unknown,false,Hung,Chon dung: doan eye=closed ket thuc tai frame 293 -> dat false tai end+1 (frame 294) theo guideline 4.2
