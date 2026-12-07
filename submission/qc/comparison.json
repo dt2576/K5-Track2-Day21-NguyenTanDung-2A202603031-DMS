@@ -1,0 +1,50 @@
+{
+  "basis": "Supplied reports, with c1/c2/c3 main XML hashes matched to report versions; no manifest-verified normalize/check rerun",
+  "flags_before": 9,
+  "flags_after": 6,
+  "disappeared": 8,
+  "new": 5,
+  "remaining": 1,
+  "xml_verified_fixed_flags": 7,
+  "review_log_statuses": {
+    "fixed": 7,
+    "false_positive": 1,
+    "unresolved": 21
+  },
+  "units_before": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1440,
+    "state_frames_unknown_any": 58,
+    "events": 5,
+    "events_confirmed": 3,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 9,
+    "landmark_points": 600
+  },
+  "units_after": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1440,
+    "state_frames_unknown_any": 61,
+    "events": 4,
+    "events_confirmed": 3,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "confirmed_error_rates": null,
+  "accuracy": "not_evaluated",
+  "c3_before_after_identical": true,
+  "review_log_scope": "14 unique supplied AutoQC flags + 15 additional unique peer-review findings; flag changes still refer only to supplied 9/6 AutoQC reports",
+  "manifest_backed_c1_replay": {
+    "before_flags": 4,
+    "after_flags": 2,
+    "after_errors": 0,
+    "agreement": "qc/agreement.json",
+    "scope": "c1 main and replica only; group 9->6 reports retained separately"
+  },
+  "decision_proposals": "qc/proposed_decisions.csv: one partial decision, two eye rework proposals, three eyebrow unresolved"
+}

@@ -1,0 +1,21 @@
+{
+  "basis": "Two Hung decisions recorded in existing submission/report.md from the earlier CSV; direct main-XML comparison now. Original adjudication CSV unavailable in Downloads during this update; full 46-row application audit not rerun.",
+  "decisions": [
+    {
+      "clip_id": "g01-c1",
+      "task_frame": 146,
+      "field": "eyes_closed_event",
+      "decision_from_prior_report": "unknown",
+      "observed_in_main_xml": "false"
+    },
+    {
+      "clip_id": "g01-c1",
+      "task_frame": 147,
+      "field": "eyes_closed_event",
+      "decision_from_prior_report": "unknown",
+      "observed_in_main_xml": "false"
+    }
+  ],
+  "action": "Confirm disposition with Dung/Hung, update on owner CVAT if accepted, save and re-export; no labels changed by this audit.",
+  "frame_mapping_status": "Supplied g01 frame_map confirms c1 task_frame equals source_frame for all 480 frames, including 146/147"
+}

@@ -196,3 +196,102 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## Quang QA handoff — 2026-12-07 (UTC+7)
+
+Scope: the 12 user-supplied files (two QC report ZIPs, two review CSVs, eight c2/c3 annotation ZIPs).
+No CVAT write, media inspection, group normalization or live rehearsal was performed.
+Environment: Windows, Python 3.12.14 in a local ignored `.venv`, dependencies installed from `requirements.txt`.
+
+| Check | Result |
+|---|---|
+| `python -m dms_lab preflight --cvat off` | 15 checks, 0 FAIL, 3 WARN: ffmpeg, ffprobe and original group manifest missing |
+| `python -m pytest -q` with `PYTHONUTF8=1` | **78 passed, 7 skipped** |
+| `python -m dms_lab demo rehearse --mode offline` with `PYTHONUTF8=1` | **PASS**; offline_before_flags, offline_after_flags and D08_offline passed; synthetic fixture only |
+| `python -m scripts.build_quang_handoff --source <supplied-file-folder> --out submission` | Generated QA handoff; XML hashes matched report annotation versions; five c2 flags verified fixed in exported XML |
+| Replay into a separate `work/quang-replay` directory | Same QC files as `submission/qc`; original source files unchanged by hash |
+| Input ZIP inspection | All eight annotation ZIPs contain only `annotations.xml`; c3 pairs identical by ZIP and XML hash |
+| Output audit | 14 unique review rows: 5 fixed by XML comparison, 9 unresolved; 54 QC form rows left unsigned; no task/job IDs or media copied into handoff |
+
+The first pytest run without UTF-8 mode had 1 failure, 77 passed and 7 skipped:
+`test_report_html_escapes` read a UTF-8 HTML file using Windows cp1252. Setting `PYTHONUTF8=1` resolved that
+environment-specific read error without changing toolkit code or tests. The last recorded run above passed.
+
+Group-specific `normalize`, `check`, `compare` and final `qc` remain pending the original manifests, c1 exports,
+independent c1-r2 exports/Agreement and visual review. The handoff `qc_summary.json` explicitly identifies its
+producer and keeps unknown rates null; Hold is an evidence-readiness assessment, not a fabricated CLI QC result.
+Existing historical live results elsewhere in this file do not describe this handoff session.
+
+## Quang QA — c1/overlap supplement (2026-12-07, UTC+7)
+
+Received six additional annotations-only ZIPs: c1 state/landmark BEFORE, AFTER and independent `-r2`.
+Main XML hashes match the supplied BEFORE/AFTER report versions; c1 state is identical in both exports.
+The six original ZIPs are retained locally in ignored `exports/received-c1/`; no raw XML, task IDs or coordinates
+were copied to the public handoff. The earlier Downloads inputs are no longer present in this update, so their
+previously generated outputs and recorded hashes were retained, not presented as newly rerun from original inputs.
+
+| Check | Result |
+|---|---|
+| `python -m scripts.audit_c1_xml --source exports/received-c1 --out work/c1-audit-replay` | PASS; repeat audit matches saved JSON; explicit task-frame/image-name scope, no inferred source-frame mapping |
+| State agreement on 480 explicit task frames | 457 agreeing frames; 23 disagreeing frames; 4.7916667% disagreement |
+| Event matching using lab CFR30 config | TP=2, FP=FN=0, P=R=F1=1; zero boundary violations; one pending excluded on each side |
+| Landmark agreement by exact shared image names | 150/150 within tolerance; no missing/status errors; NME=0.005122107008280638, normalized by reference face-box diagonal |
+| c1r structural inspection | BEFORE matphai is outside the face group (group 0); AFTER one face + seven skeletons in group 11 with all 50 unique IDs. Two flags share this one root cause |
+| Decision application check | At task frames 146/147, main export is `eyes_closed_event=false`; earlier report records Hung's decision `unknown`. No label changes made. Full original adjudication CSV was unavailable in this update, so no claim of rerunning all 46 decisions |
+| Updated review log | 14 rows: 7 XML-verified fixed flags, 7 unresolved |
+| `PYTHONUTF8=1; python -m pytest -q` | **78 passed, 7 skipped** |
+| `python -m dms_lab demo rehearse --mode offline` | **PASS**, synthetic offline fixture only |
+| `python -m dms_lab preflight --cvat off` | 15 checks, 0 FAIL, 3 WARN: ffmpeg, ffprobe, original manifest missing |
+
+Official manifest-verified normalize/check/compare, data permission checks and visual adjudication remain pending.
+The XML agreement audit corroborates Dung's reported metrics but is not named `agreement.json` or claimed as a full
+group normalization. Both QC handoff decisions remain Hold.
+
+## Quang QA — independent follow-through and peer-review integration (2026-12-07, UTC+7)
+
+Read the latest GitHub branch/PR inventories: only main and feature/trai-annotation-c3 exist; no g01 manifest
+or complete group submission was found. Searched readable D-drive paths and relevant Downloads entries for
+clips.csv/frame_map.csv/agreement.json; only demo/fixture manifests were found. Some unrelated protected paths
+were unreadable. A read-only unauthenticated localhost:8080 about probe could not connect; no login or CVAT writes.
+
+| Check | Result |
+|---|---|
+| Import Trại c2 review from branch a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51 | 20 source rows (18 confirmed, 2 unresolved), server IDs/links removed; source statuses preserved |
+| Merge into shared review log by stable issue ID | 5 existing IDs retained; 15 additional findings imported as unresolved for current AFTER disposition; 29 total, 7 fixed / 22 unresolved |
+| XML A1 c1 schema check | One face_state track, 480 dense task frames, exactly one attribute per configured state/event field, all values in taxonomy enums; A1 c1 pass with explicit XML-only evidence |
+| QC form | 1 of 54 rows completed; 53 intentionally unsigned pending required evidence |
+| `PYTHONUTF8=1; python -m pytest -q` | **78 passed, 7 skipped** |
+| `python -m dms_lab demo rehearse --mode offline` | **PASS**, fixture only |
+| Handoff consistency/privacy | 29 unique review IDs; source peer statuses retained, review job IDs/URLs blank; no media or numeric server task links included |
+
+Manual integration and the A1 check are documented in submission/qc/completion_audit.json and
+peer_review_followup.csv. The original AutoQC flag-change totals remain 9 → 6; the added peer findings are not
+added to those automatic flag totals. Current AFTER review completion, source mapping/permission and final
+QC release cannot be established from the available evidence. No missing information was replaced with a pass.
+
+## Quang QA — manifest-backed c1 pipeline and Git handoff (2026-12-07, UTC+7)
+
+Received the original g01 clips.csv/frame_map.csv. Validation returned no manifest errors: six clip IDs,
+1,440 video map rows and 12 image map rows. Original manifests retained in ignored data/manifests/.
+Public copies clear only server task IDs; clip IDs, frame indices, timestamps and image names are preserved.
+
+| Check | Result |
+|---|---|
+| `python -m scripts.run_quang_c1_pipeline --source exports/received-c1 --manifest data/manifests --out work/quang-manifest-v4` | PASS: privacy-clean six ZIP copies; all annotation payloads unchanged; normalize/check/compare completed |
+| c1 BEFORE normalize/check | 480 state frames, 200 landmark points, 4 faces; 4 flags (2 error, 2 review), zero blocker |
+| c1 AFTER normalize/check | Same coverage; 2 review flags, zero error/blocker |
+| c1 overlap normalize/check | 480 frames, 150 points, 3 faces; 1 pending-event review, zero error/blocker |
+| CLI compare --intersect from manifest-normalized data | 457/480 state frames agree; event P/R/F1=1; 150/150 points in tolerance; NME=0.005122107008280638; matches independent XML audit |
+| Partial-event adjudication | Frames 468–479 already contain can_review=true/review_reason=partial_event; manifest ends at 479. Keep pending, exclude as positive; not a confirmed label error |
+| User review statement | User reports having viewed images and authorizes proposed decisions. Recorded separately; no unspecified pixel observations invented |
+| Final shared review log | 29 unique IDs: 7 fixed, 1 false_positive (valid partial, not a label error), 21 unresolved; two eye-cluster rework proposals and three eyebrow unresolved cases documented |
+| QC form | A1 c1 and B1 c1 pass with XML/manifest evidence; 52 rows still unsigned |
+| `PYTHONUTF8=1; python -m pytest -q` | **78 passed, 7 skipped** |
+| `python -m dms_lab demo rehearse --mode offline` | **PASS**; synthetic fixture only |
+| `python -m dms_lab preflight --cvat off` after adding manifest | **24 checks: 3 FAIL, 5 WARN**. Manifest/schema checks pass; three LaPa stills absent. FFmpeg/ffprobe and prepared-video metadata absent. This is not a live/media-readiness pass |
+| Privacy and provenance audit | Six output ZIPs annotations-only, personal metadata/server task+job IDs removed; original six ZIP and two manifest hashes unchanged; no media/task links staged |
+
+Official c1 agreement is now available as submission/qc/agreement.json. Source coverage for a full group replay
+is still incomplete in the current local inputs (c2/c3 original ZIPs no longer available in Downloads);
+prior supplied group reports remain separate. Group normalized AFTER and a final Release decision have not
+been fabricated. No CVAT/server writes or live rehearsal occurred.

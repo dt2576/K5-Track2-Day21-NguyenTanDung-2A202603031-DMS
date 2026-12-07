@@ -1,0 +1,6 @@
+{
+  "user_statement": "Minh da xem anh va ban tu chon quyet dinh luon cho minh, minh chiu trach nhiem",
+  "recorded_at": "2026-12-07T22:19:17+07:00",
+  "interpretation": "User reports having viewed images and authorizes suggested decisions. No specific eyebrow-contour observations or per-flag accept/reject outcomes were supplied.",
+  "agent_scope": "Partial-event decision supported directly by manifest/XML; two eye-cluster rework proposals rely on prior peer-review evidence; three eyebrow cases remain unresolved. No CVAT writes or fabricated pixel inspection."
+}

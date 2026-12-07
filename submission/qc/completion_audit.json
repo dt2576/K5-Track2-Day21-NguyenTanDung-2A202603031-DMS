@@ -1,0 +1,58 @@
+{
+  "scope": "Final independent checks using files available locally and latest GitHub branch inventory",
+  "repo_branches": [
+    "main",
+    "feature/trai-annotation-c3"
+  ],
+  "repo_heads": {
+    "main": "5b3bc37651cbbd344c39e441d0bed390de9776b3",
+    "feature/trai-annotation-c3": "a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51"
+  },
+  "manifest_search": "No g01 clips.csv/frame_map.csv found among readable paths on D drive or relevant Downloads entries; demo/fixture manifests excluded. Some unrelated protected paths could not be read.",
+  "cvat_read_only_probe": "http://localhost:8080/api/server/about unavailable (ConnectionError); no login or writes attempted",
+  "peer_review_source": "Git branch feature/trai-annotation-c3 at a4fce0503a7e0c96650ef0dff4aee4fdd4c45a51",
+  "peer_review_source_statuses": {
+    "confirmed": 18,
+    "unresolved": 2
+  },
+  "peer_review_imported_unique_rows": 15,
+  "review_log_rows": 29,
+  "review_log_statuses": {
+    "fixed": 7,
+    "false_positive": 1,
+    "unresolved": 21
+  },
+  "qc_form_completed": [
+    {
+      "clip_id": "g01-c1",
+      "item_id": "A1",
+      "result": "pass",
+      "basis": "480 explicit task-frame rows; one track; one attribute per configured state/event field; values in taxonomy enums"
+    },
+    {
+      "clip_id": "g01-c1",
+      "item_id": "B1",
+      "result": "pass",
+      "basis": "Manifest-normalized c1 event intervals inside 0..479; EVENT_RANGE no flags"
+    }
+  ],
+  "qc_form_incomplete_rows": 52,
+  "checked_at": "2026-12-07T22:17:53+07:00",
+  "caveat": "Author statuses preserved in source review; imported unresolved rows do not assert current AFTER defects. No visual sign-off or Release claim.",
+  "manifest_update": {
+    "status": "received and validated",
+    "clip_ids": [
+      "g01-c1",
+      "g01-c1r",
+      "g01-c2",
+      "g01-c2r",
+      "g01-c3",
+      "g01-c3r"
+    ],
+    "frame_map_rows": 1452,
+    "errors": [],
+    "server_task_ids_removed_in_public_copy": true
+  },
+  "agreement_update": "Manifest-backed c1/overlap pipeline completed; qc/agreement.json added",
+  "decision_proposals": "qc/proposed_decisions.csv: one partial decision, two eye rework proposals, three eyebrow unresolved"
+}
